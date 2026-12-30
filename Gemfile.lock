@@ -42,7 +42,7 @@ GEM
     rubocop-shopify (2.18.0)
       rubocop (~> 1.62)
     ruby-progressbar (1.13.0)
-    simplecov (1.3.2)
+    simplecov (1.3.3)
     simplecov-cobertura (4.0.0)
       rexml
       simplecov (~> 1.0)
@@ -62,7 +62,7 @@ DEPENDENCIES
   rubocop (~> 1.91)
   rubocop-minitest
   rubocop-shopify
-  simplecov (~> 1.3.2)
+  simplecov (~> 1.3.3)
   simplecov-cobertura
 
 BUNDLED WITH
